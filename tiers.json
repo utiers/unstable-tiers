@@ -1,154 +1,333 @@
 {
  "Vort3xxxYT": {
   "tier": "HT3",
-  "modo": "Mace"
+  "modo": "Mace",
+  "todos": {
+   "Mace": "HT3",
+   "Cart": "LT3",
+   "Spear": "LT3",
+   "Sword": "HT4",
+   "Diamante SMP": "HT4",
+   "Dia Pot": "HT4",
+   "UHC": "LT4",
+   "Axe": "LT4",
+   "Crystal": "HT5"
+  }
  },
  "TungTungYoung": {
   "tier": "RHT1",
-  "modo": "Mace"
+  "modo": "Mace",
+  "todos": {
+   "Mace": "RHT1",
+   "Sword": "HT2",
+   "Diamante SMP": "HT3",
+   "Spear": "HT3",
+   "Dia Pot": "LT3",
+   "SMP": "LT3",
+   "Cart": "LT3",
+   "UHC": "LT4"
+  }
  },
  "TrySani_": {
   "tier": "LT3",
-  "modo": "SMP"
+  "modo": "SMP",
+  "todos": {
+   "SMP": "LT3",
+   "Dia Pot": "LT3",
+   "Sword": "LT3",
+   "Diamante SMP": "LT3",
+   "Spear": "LT3",
+   "Mace": "LT3",
+   "UHC": "HT4",
+   "Cart": "HT4",
+   "Axe": "HT4"
+  }
  },
  "apenasresenha": {
   "tier": "LT5",
-  "modo": "Dia Pot"
+  "modo": "Dia Pot",
+  "todos": {
+   "Dia Pot": "LT5",
+   "Mace": "LT5",
+   "Sword": "LT5"
+  }
  },
  "SwifttDolphin": {
   "tier": "LT4",
-  "modo": "Spear"
+  "modo": "Spear",
+  "todos": {
+   "Spear": "LT4",
+   "Mace": "HT5",
+   "Cart": "LT5",
+   "Diamante SMP": "LT5"
+  }
  },
  "yunacomsono": {
   "tier": "LT2",
-  "modo": "Mace"
+  "modo": "Mace",
+  "todos": {
+   "Mace": "LT2",
+   "Spear": "HT3",
+   "Sword": "HT3",
+   "Diamante SMP": "LT3",
+   "Cart": "LT3"
+  }
  },
  "MLT_JO": {
   "tier": "LT4",
-  "modo": "Spear"
+  "modo": "Spear",
+  "todos": {
+   "Spear": "LT4",
+   "Cart": "HT5",
+   "Mace": "LT5"
+  }
  },
  "inqw": {
   "tier": "LT3",
-  "modo": "Crystal"
+  "modo": "Crystal",
+  "todos": {
+   "Crystal": "LT3",
+   "Spear": "LT4",
+   "Mace": "HT5"
+  }
  },
  "olhaoruim": {
   "tier": "HT3",
-  "modo": "Crystal"
+  "modo": "Crystal",
+  "todos": {
+   "Crystal": "HT3"
+  }
  },
  "Zynithh": {
   "tier": "LT3",
-  "modo": "Mace"
+  "modo": "Mace",
+  "todos": {
+   "Mace": "LT3"
+  }
  },
  "ryu_l23": {
   "tier": "LT3",
-  "modo": "Mace"
+  "modo": "Mace",
+  "todos": {
+   "Mace": "LT3"
+  }
  },
  "_RyanGG_": {
   "tier": "HT5",
-  "modo": "Cart"
+  "modo": "Cart",
+  "todos": {
+   "Cart": "HT5",
+   "Diamante SMP": "LT5"
+  }
  },
  "_ImMoura": {
   "tier": "HT3",
-  "modo": "Crystal"
+  "modo": "Crystal",
+  "todos": {
+   "Crystal": "HT3",
+   "Spear": "HT5",
+   "Mace": "LT5",
+   "Cart": "LT5",
+   "SMP": "LT5"
+  }
  },
  "rayzzer_miau": {
   "tier": "HT3",
-  "modo": "Dia Pot"
+  "modo": "Dia Pot",
+  "todos": {
+   "Dia Pot": "HT3",
+   "SMP": "HT3",
+   "UHC": "LT3",
+   "Axe": "LT3",
+   "Mace": "HT4",
+   "Cart": "LT4"
+  }
  },
  "IICreper_": {
   "tier": "LT5",
-  "modo": "Diamante SMP"
+  "modo": "Diamante SMP",
+  "todos": {
+   "Diamante SMP": "LT5",
+   "Mace": "LT5",
+   "Cart": "LT5"
+  }
  },
  "die": {
   "tier": "LT1",
-  "modo": "Mace"
+  "modo": "Mace",
+  "todos": {
+   "Mace": "LT1",
+   "Sword": "LT2",
+   "Cart": "LT3"
+  }
  },
  "Jandrawn": {
   "tier": "HT4",
-  "modo": "Mace"
+  "modo": "Mace",
+  "todos": {
+   "Mace": "HT4"
+  }
  },
  "Vini55568": {
   "tier": "LT5",
-  "modo": "Mace"
+  "modo": "Mace",
+  "todos": {
+   "Mace": "LT5",
+   "Spear": "LT5"
+  }
  },
  "sllikesRin": {
   "tier": "LT2",
-  "modo": "Mace"
+  "modo": "Mace",
+  "todos": {
+   "Mace": "LT2",
+   "Spear": "HT3"
+  }
  },
  "ROXIZZIN2": {
   "tier": "LT5",
-  "modo": "Spear"
+  "modo": "Spear",
+  "todos": {
+   "Spear": "LT5"
+  }
  },
  "kotxqn": {
   "tier": "LT2",
-  "modo": "Mace"
+  "modo": "Mace",
+  "todos": {
+   "Mace": "LT2"
+  }
  },
  "Vxludy": {
   "tier": "HT3",
-  "modo": "Cart"
+  "modo": "Cart",
+  "todos": {
+   "Cart": "HT3"
+  }
  },
  "kaio_p2": {
   "tier": "LT5",
-  "modo": "Mace"
+  "modo": "Mace",
+  "todos": {
+   "Mace": "LT5",
+   "Spear": "LT5"
+  }
  },
  "MurilinGG1903": {
   "tier": "LT5",
-  "modo": "Mace"
+  "modo": "Mace",
+  "todos": {
+   "Mace": "LT5",
+   "Spear": "LT5"
+  }
  },
  "Meggie2010": {
   "tier": "HT5",
-  "modo": "Spear"
+  "modo": "Spear",
+  "todos": {
+   "Spear": "HT5"
+  }
  },
  "EndyManOFC": {
   "tier": "LT4",
-  "modo": "Mace"
+  "modo": "Mace",
+  "todos": {
+   "Mace": "LT4",
+   "Crystal": "LT5"
+  }
  },
  "Floweb_": {
   "tier": "LT4",
-  "modo": "Mace"
+  "modo": "Mace",
+  "todos": {
+   "Mace": "LT4",
+   "Spear": "HT5",
+   "Cart": "LT5"
+  }
  },
  "srautolarp": {
   "tier": "LT5",
-  "modo": "Mace"
+  "modo": "Mace",
+  "todos": {
+   "Mace": "LT5"
+  }
  },
  "kogart22": {
   "tier": "LT5",
-  "modo": "Axe"
+  "modo": "Axe",
+  "todos": {
+   "Axe": "LT5"
+  }
  },
  "jakethenewba": {
   "tier": "HT3",
-  "modo": "Crystal"
+  "modo": "Crystal",
+  "todos": {
+   "Crystal": "HT3"
+  }
  },
  "Nelsa_034": {
   "tier": "LT3",
-  "modo": "Crystal"
+  "modo": "Crystal",
+  "todos": {
+   "Crystal": "LT3"
+  }
  },
  "axtoy": {
   "tier": "LT2",
-  "modo": "Crystal"
+  "modo": "Crystal",
+  "todos": {
+   "Crystal": "LT2",
+   "Diamante SMP": "LT3",
+   "SMP": "HT4",
+   "Dia Pot": "HT5"
+  }
  },
  "haimetro": {
   "tier": "LT3",
-  "modo": "Mace"
+  "modo": "Mace",
+  "todos": {
+   "Mace": "LT3",
+   "Cart": "LT3",
+   "Crystal": "LT3",
+   "SMP": "LT3"
+  }
  },
  "GFgeferson": {
   "tier": "LT3",
-  "modo": "Crystal"
+  "modo": "Crystal",
+  "todos": {
+   "Crystal": "LT3"
+  }
  },
  "davi_756": {
   "tier": "LT5",
-  "modo": "Crystal"
+  "modo": "Crystal",
+  "todos": {
+   "Crystal": "LT5"
+  }
  },
  "Oldkvn": {
   "tier": "HT5",
-  "modo": "Crystal"
+  "modo": "Crystal",
+  "todos": {
+   "Crystal": "HT5",
+   "Mace": "LT5"
+  }
  },
  "TigoOverdose": {
   "tier": "LT3",
-  "modo": "Spear"
+  "modo": "Spear",
+  "todos": {
+   "Spear": "LT3",
+   "Mace": "LT3"
+  }
  },
  "Wzynx": {
   "tier": "HT5",
-  "modo": "Crystal"
+  "modo": "Crystal",
+  "todos": {
+   "Crystal": "HT5"
+  }
  }
 }
