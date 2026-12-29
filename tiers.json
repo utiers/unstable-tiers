@@ -28,7 +28,7 @@
    "UHC": "LT4"
   }
  },
- "TrySani_": {
+ "KrynGoated": {
   "tier": "LT3",
   "modo": "SMP",
   "todos": {
@@ -273,14 +273,15 @@
    "Crystal": "LT3"
   }
  },
- "axtoy": {
+ "AMulherSalame": {
   "tier": "LT2",
   "modo": "Crystal",
   "todos": {
    "Crystal": "LT2",
    "Diamante SMP": "LT3",
    "SMP": "HT4",
-   "Dia Pot": "HT5"
+   "Dia Pot": "HT4",
+   "Axe": "HT4"
   }
  },
  "haimetro": {
@@ -328,6 +329,13 @@
   "modo": "Crystal",
   "todos": {
    "Crystal": "HT5"
+  }
+ },
+ "axitoyy": {
+  "tier": "HT3",
+  "modo": "Crystal",
+  "todos": {
+   "Crystal": "HT3"
   }
  }
 }
