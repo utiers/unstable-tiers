@@ -259,13 +259,6 @@
    "Axe": "LT5"
   }
  },
- "jakethenewba": {
-  "tier": "HT3",
-  "modo": "Crystal",
-  "todos": {
-   "Crystal": "HT3"
-  }
- },
  "Nelsa_034": {
   "tier": "LT3",
   "modo": "Crystal",
@@ -336,6 +329,13 @@
   "modo": "Crystal",
   "todos": {
    "Crystal": "HT3"
+  }
+ },
+ "kxxhollow": {
+  "tier": "LT2",
+  "modo": "Crystal",
+  "todos": {
+   "Crystal": "LT2"
   }
  }
 }
