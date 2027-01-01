@@ -12,7 +12,8 @@
    "UHC": "LT4",
    "Axe": "LT4",
    "Crystal": "HT5"
-  }
+  },
+  "pais": "br"
  },
  "TungTungYoung": {
   "tier": "RHT1",
@@ -26,7 +27,8 @@
    "SMP": "LT3",
    "Cart": "LT3",
    "UHC": "LT4"
-  }
+  },
+  "pais": "uy"
  },
  "KrynGoated": {
   "tier": "LT3",
@@ -41,7 +43,8 @@
    "UHC": "HT4",
    "Cart": "HT4",
    "Axe": "HT4"
-  }
+  },
+  "pais": "br"
  },
  "apenasresenha": {
   "tier": "LT5",
@@ -50,7 +53,8 @@
    "Dia Pot": "LT5",
    "Mace": "LT5",
    "Sword": "LT5"
-  }
+  },
+  "pais": "br"
  },
  "SwifttDolphin": {
   "tier": "LT4",
@@ -60,7 +64,8 @@
    "Mace": "HT5",
    "Cart": "LT5",
    "Diamante SMP": "LT5"
-  }
+  },
+  "pais": "br"
  },
  "yunacomsono": {
   "tier": "LT2",
@@ -71,7 +76,8 @@
    "Sword": "HT3",
    "Diamante SMP": "LT3",
    "Cart": "LT3"
-  }
+  },
+  "pais": "br"
  },
  "MLT_JO": {
   "tier": "LT4",
@@ -80,7 +86,8 @@
    "Spear": "LT4",
    "Cart": "HT5",
    "Mace": "LT5"
-  }
+  },
+  "pais": "br"
  },
  "inqw": {
   "tier": "LT3",
@@ -89,28 +96,32 @@
    "Crystal": "LT3",
    "Spear": "LT4",
    "Mace": "HT5"
-  }
+  },
+  "pais": "cl"
  },
  "olhaoruim": {
   "tier": "HT3",
   "modo": "Crystal",
   "todos": {
    "Crystal": "HT3"
-  }
+  },
+  "pais": "br"
  },
  "Zynithh": {
   "tier": "LT3",
   "modo": "Mace",
   "todos": {
    "Mace": "LT3"
-  }
+  },
+  "pais": "us"
  },
  "ryu_l23": {
   "tier": "LT3",
   "modo": "Mace",
   "todos": {
    "Mace": "LT3"
-  }
+  },
+  "pais": "cl"
  },
  "_RyanGG_": {
   "tier": "HT5",
@@ -118,7 +129,8 @@
   "todos": {
    "Cart": "HT5",
    "Diamante SMP": "LT5"
-  }
+  },
+  "pais": "br"
  },
  "_ImMoura": {
   "tier": "HT3",
@@ -129,7 +141,8 @@
    "Mace": "LT5",
    "Cart": "LT5",
    "SMP": "LT5"
-  }
+  },
+  "pais": "br"
  },
  "rayzzer_miau": {
   "tier": "HT3",
@@ -141,7 +154,8 @@
    "Axe": "LT3",
    "Mace": "HT4",
    "Cart": "LT4"
-  }
+  },
+  "pais": "br"
  },
  "IICreper_": {
   "tier": "LT5",
@@ -150,7 +164,8 @@
    "Diamante SMP": "LT5",
    "Mace": "LT5",
    "Cart": "LT5"
-  }
+  },
+  "pais": "br"
  },
  "die": {
   "tier": "LT1",
@@ -159,14 +174,16 @@
    "Mace": "LT1",
    "Sword": "LT2",
    "Cart": "LT3"
-  }
+  },
+  "pais": "py"
  },
  "Jandrawn": {
   "tier": "HT4",
   "modo": "Mace",
   "todos": {
    "Mace": "HT4"
-  }
+  },
+  "pais": "br"
  },
  "Vini55568": {
   "tier": "LT5",
@@ -174,7 +191,8 @@
   "todos": {
    "Mace": "LT5",
    "Spear": "LT5"
-  }
+  },
+  "pais": "br"
  },
  "sllikesRin": {
   "tier": "LT2",
@@ -182,28 +200,32 @@
   "todos": {
    "Mace": "LT2",
    "Spear": "HT3"
-  }
+  },
+  "pais": "br"
  },
  "ROXIZZIN2": {
   "tier": "LT5",
   "modo": "Spear",
   "todos": {
    "Spear": "LT5"
-  }
+  },
+  "pais": "br"
  },
  "kotxqn": {
   "tier": "LT2",
   "modo": "Mace",
   "todos": {
    "Mace": "LT2"
-  }
+  },
+  "pais": "br"
  },
  "Vxludy": {
   "tier": "HT3",
   "modo": "Cart",
   "todos": {
    "Cart": "HT3"
-  }
+  },
+  "pais": "br"
  },
  "kaio_p2": {
   "tier": "LT5",
@@ -211,7 +233,8 @@
   "todos": {
    "Mace": "LT5",
    "Spear": "LT5"
-  }
+  },
+  "pais": "br"
  },
  "MurilinGG1903": {
   "tier": "LT5",
@@ -219,14 +242,16 @@
   "todos": {
    "Mace": "LT5",
    "Spear": "LT5"
-  }
+  },
+  "pais": "br"
  },
  "Meggie2010": {
   "tier": "HT5",
   "modo": "Spear",
   "todos": {
    "Spear": "HT5"
-  }
+  },
+  "pais": "br"
  },
  "EndyManOFC": {
   "tier": "LT4",
@@ -234,7 +259,8 @@
   "todos": {
    "Mace": "LT4",
    "Crystal": "LT5"
-  }
+  },
+  "pais": "br"
  },
  "Floweb_": {
   "tier": "LT4",
@@ -243,28 +269,32 @@
    "Mace": "LT4",
    "Spear": "HT5",
    "Cart": "LT5"
-  }
+  },
+  "pais": "br"
  },
  "srautolarp": {
   "tier": "LT5",
   "modo": "Mace",
   "todos": {
    "Mace": "LT5"
-  }
+  },
+  "pais": "br"
  },
  "kogart22": {
   "tier": "LT5",
   "modo": "Axe",
   "todos": {
    "Axe": "LT5"
-  }
+  },
+  "pais": "br"
  },
  "Nelsa_034": {
   "tier": "LT3",
   "modo": "Crystal",
   "todos": {
    "Crystal": "LT3"
-  }
+  },
+  "pais": "br"
  },
  "AMulherSalame": {
   "tier": "LT2",
@@ -275,7 +305,8 @@
    "SMP": "HT4",
    "Dia Pot": "HT4",
    "Axe": "HT4"
-  }
+  },
+  "pais": "br"
  },
  "haimetro": {
   "tier": "LT3",
@@ -285,21 +316,24 @@
    "Cart": "LT3",
    "Crystal": "LT3",
    "SMP": "LT3"
-  }
+  },
+  "pais": "br"
  },
  "GFgeferson": {
   "tier": "LT3",
   "modo": "Crystal",
   "todos": {
    "Crystal": "LT3"
-  }
+  },
+  "pais": "br"
  },
  "davi_756": {
   "tier": "LT5",
   "modo": "Crystal",
   "todos": {
    "Crystal": "LT5"
-  }
+  },
+  "pais": "br"
  },
  "Oldkvn": {
   "tier": "HT5",
@@ -307,28 +341,32 @@
   "todos": {
    "Crystal": "HT5",
    "Mace": "LT5"
-  }
+  },
+  "pais": "br"
  },
  "Wzynx": {
   "tier": "HT5",
   "modo": "Crystal",
   "todos": {
    "Crystal": "HT5"
-  }
+  },
+  "pais": "br"
  },
  "axitoyy": {
   "tier": "HT3",
   "modo": "Crystal",
   "todos": {
    "Crystal": "HT3"
-  }
+  },
+  "pais": "ar"
  },
  "kxxhollow": {
   "tier": "LT2",
   "modo": "Crystal",
   "todos": {
    "Crystal": "LT2"
-  }
+  },
+  "pais": "br"
  },
  "TigoSxntinell": {
   "tier": "LT3",
@@ -336,6 +374,7 @@
   "todos": {
    "Spear": "LT3",
    "Mace": "LT3"
-  }
+  },
+  "pais": "br"
  }
 }
