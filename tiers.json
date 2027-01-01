@@ -309,14 +309,6 @@
    "Mace": "LT5"
   }
  },
- "TigoOverdose": {
-  "tier": "LT3",
-  "modo": "Spear",
-  "todos": {
-   "Spear": "LT3",
-   "Mace": "LT3"
-  }
- },
  "Wzynx": {
   "tier": "HT5",
   "modo": "Crystal",
@@ -336,6 +328,14 @@
   "modo": "Crystal",
   "todos": {
    "Crystal": "LT2"
+  }
+ },
+ "TigoSxntinell": {
+  "tier": "LT3",
+  "modo": "Spear",
+  "todos": {
+   "Spear": "LT3",
+   "Mace": "LT3"
   }
  }
 }
